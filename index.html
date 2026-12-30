@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wy'East South Side Strategy: Mt. Hood Old Chute</title>
+<title>Wy'east South Side Strategy: Mt. Hood Old Chute</title>
 <meta name="theme-color" content="#1a3a4a">
 <meta name="apple-mobile-web-app-title" content="Wy'East">
 <link rel="manifest" href="manifest.webmanifest">
@@ -989,7 +989,7 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   navigator.serviceWorker.register('sw.js')
     .then(() => navigator.serviceWorker.ready)
     .then(() => {
-      document.getElementById('offline-status').textContent = '✓ Saved on this phone. Opens without signal.';
+      document.getElementById('offline-status').textContent = '✓  Saves on a phone. Opens without signal.';
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
     })
     .catch(() => {});
